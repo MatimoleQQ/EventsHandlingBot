@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Obiad",
+        "date": "1111-11-11T11:11:00",
+        "reminded": false
+    },
+    {
+        "id": 2,
+        "title": "Kolacja",
+        "date": "1111-11-11T12:11:00",
+        "reminded": false
+    },
+    {
+        "id": 3,
+        "title": "Mechanik",
+        "date": "1111-11-12T11:11:00",
+        "reminded": false
+    },
+    {
+        "id": 4,
+        "title": "Nauka Matematyki",
+        "date": "1234-12-12T12:12:00",
+        "reminded": false
+    },
+    {
+        "id": 5,
+        "title": "Autobus",
+        "date": "2025-12-24T12:12:00",
+        "reminded": false
+    },
+    {
+        "id": 6,
+        "title": "Gieraltowice",
+        "date": "2025-10-12T10:07:00",
+        "reminded": false
+    },
+    {
+        "id": 7,
+        "title": "Potezne",
+        "date": "2025-12-10T15:08:00",
+        "reminded": true
+    }
+]
